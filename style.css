@@ -1,0 +1,50 @@
+  <style>
+    #chat-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+    padding-bottom: 100px;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: #34363A;
+    color: white;
+    padding: 12px;
+    border-radius: 15px;
+    max-width: 80%;
+}
+
+.ai-message {
+    align-self: flex-start;
+    background: #eeeeee;
+    color: black;
+    padding: 12px;
+    border-radius: 15px;
+    max-width: 80%;
+  }
+   .MainInterface {
+     text-align:center;
+  
+   }
+   .Chat-box textarea {
+     padding:10px 15px;
+     height:45px;
+     width:95%;
+     box-sizing:border-box;
+    position: fixed;
+     bottom:10px;
+     border-radius:25px;
+   }
+    .Chat-box button {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    z-index: 2;
+      }
+ </style>
