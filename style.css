@@ -30,8 +30,8 @@
    }
    .Chat-box textarea {
      padding:10px 15px;
-     height:45px;
-     width:95%;
+     height:100px;
+     width:100%;
      box-sizing:border-box;
     position: fixed;
      bottom:10px;
